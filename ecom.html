@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>E-commerace Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="container p-5">
+        <div class="row row-cols-1 row-cols-md-2">
+            <div class="col">
+                <div class="card" style="width: 18rem;">
+                    <img src="shoe1.jpg" class="card-img-top" alt="...">
+                </div>
+            </div>
+            <div class="col">
+                <p>Items detais</p>
+                <h2>Fall Limited Edition</h2>
+                <h2>Sneakers</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, fuga.</p>
+                <h2>$125.00</h2>
+                <div class="d-flex align-items-center mb-4">
+                    <span class="me-3"><h3 style="color: darkblue;">Quantity</h3></span>
+
+                    <div class="input-group" style="width: 140px;">
+                        <button class="btn btn-outline-secondary" type="button" onclick="decrease()">-</button>
+                        <input type="text" id="qty" class="form-control text-center" value="1" min="1">
+                        <button class="btn btn-outline-secondary" type="button" onclick="increase()">+</button>
+                    </div> &nbsp; &nbsp; &nbsp; <span><button class="btn btn-warning btn-outline-danger" id="btns"> BUY </button></span>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function increase() {
+            let qty = document.getElementById("qty");
+            qty.value = parseInt(qty.value) + 1;
+        }
+
+        function decrease() {
+            let qty = document.getElementById("qty");
+            if (qty.value > 1) {
+                qty.value = parseInt(qty.value) - 1;
+            }
+        }
+        alert('Thank You')
+            return true
+
+    </script>
+</body>
+
+</html>

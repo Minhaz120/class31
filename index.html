@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Form Validation</title>
+    <style></style>
+</head>
+
+<body>
+    <form onsubmit=" return test()">
+        <Label>Username</Label><br>
+        <input type="text" id="user_name" placeholder="Enter Userame"><br> <br>
+        <label for="">E-mail</label><br>
+        <input type="email" id="user_email" placeholder="Enter Your Email"><br> <br>
+        <label for="">Phone Number</label><br>
+        <input type="tel" id="user_phone" placeholder="Enter Phone Number"><br> <br>
+        <!-- <input type="password" id="user_password" placeholder="Enter Password"><br> <br> -->
+        <label for="">Say Something</label><br>
+        <textarea id="user_message" cols="22" rows="5" placeholder="Say Something"></textarea><br><br>
+        <button type="submit">Submit</button>
+    </form>
+
+
+    <script>
+        function test() {
+            let n = document.getElementById('user_name').value.trim();
+            let e = document.getElementById('user_email').value.trim();
+            let p = document.getElementById('user_phone').value.trim();
+            let m = document.getElementById('user_message').value.trim();
+
+            if (n===''){
+                alert('Please Enter Username \n or, Get Out')
+                return false
+            }
+            if (e===''){
+                alert('Please Enter email \n or, Get Out')
+                return false
+            }
+            if (p===''){
+                alert('Please Enter your phone \n or, Get Out')
+                return false
+            }
+            if (m===''){
+                alert('Please Say Something \n or, Get Out')
+                return false
+            }
+            alert('Thank You')
+            return true
+        }
+    </script>
+</body>
+
+</html>
